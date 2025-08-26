@@ -1,0 +1,31 @@
+﻿<Properties StartupConfiguration="{868DBC61-BE0A-3D4E-6943-FBA6AF857F47}|">
+  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/Scripts/SpawnManager.cs">
+    <Files>
+      <File FileName="Assets/Scripts/SpawnManager.cs" Line="25" Column="1" />
+      <File FileName="Assets/Scripts/PlayerController.cs" Line="11" Column="5" />
+      <File FileName="Assets/Scripts/MoveForward.cs" Line="14" Column="80" />
+      <File FileName="Assets/Scripts/RotateCoin.cs" />
+      <File FileName="Assets/Scripts/GameManager.cs" Line="27" Column="1" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="Personal Project copy" expanded="True">
+            <Node name="Assets" expanded="True">
+              <Node name="Scripts" expanded="True">
+                <Node name="SpawnManager.cs" selected="True" />
+              </Node>
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.Assembly-CSharp PreferredExecutionTarget="60825c34-d6b7-4218-a888-9e1e48c5d799" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+</Properties>

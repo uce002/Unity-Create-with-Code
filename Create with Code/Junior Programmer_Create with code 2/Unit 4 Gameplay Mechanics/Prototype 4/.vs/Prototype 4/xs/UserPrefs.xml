@@ -1,0 +1,32 @@
+﻿<Properties StartupConfiguration="{53F2696F-91F9-D403-3CD8-B368D375157F}|">
+  <MonoDevelop.Ide.Workbench ActiveDocument="Assets/Challenge 4/Scripts/PlayerControllerX.cs">
+    <Files>
+      <File FileName="Assets/Challenge 4/Scripts/PlayerControllerX.cs" Line="9" Column="34" />
+      <File FileName="Assets/Challenge 4/Scripts/EnemyX.cs" Line="25" Column="6" />
+      <File FileName="Assets/Challenge 4/Scripts/SpawnManagerX.cs" Line="66" Column="44" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="Prototype 4" expanded="True">
+            <Node name="Assets" expanded="True">
+              <Node name="Challenge 4" expanded="True">
+                <Node name="Scripts" expanded="True">
+                  <Node name="PlayerControllerX.cs" selected="True" />
+                </Node>
+              </Node>
+              <Node name="Scripts" expanded="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MonoDevelop.Ide.ItemProperties.Assembly-CSharp PreferredExecutionTarget="db0ab4dc-fed3-4aac-804b-e8562b321007" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+  <MultiItemStartupConfigurations />
+</Properties>
